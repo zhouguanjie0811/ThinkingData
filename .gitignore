@@ -6,3 +6,6 @@
 /captures
 .externalNativeBuild
 repo/
+/demo/
+local.properties
+/document*
